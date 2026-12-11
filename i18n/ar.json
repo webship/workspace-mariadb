@@ -1,0 +1,12 @@
+{
+  "Adminer": "Adminer",
+  "MariaDB": "MariaDB",
+  "The DATABASE menu of a project whose database is MariaDB: its console, tables and sizes, export and import, web admin": "قائمة DATABASE لمشروع قاعدة بياناته MariaDB: وحدة التحكم الخاصة بها، والجداول وأحجامها، والتصدير والاستيراد، والإدارة عبر الويب",
+  "Web admin": "إدارة الويب",
+  "What the DATABASE menu offers to open a MariaDB database in a browser. On DDEV each is the official add-on (ddev/ddev-adminer, ddev/ddev-phpmyadmin), added to a project the first time it is asked for, and the project restarted. The other runtimes cannot add a web admin to a project yet.": "ما تعرضه قائمة DATABASE لفتح قاعدة بيانات MariaDB في المتصفح. على DDEV كلٌّ منها هو الإضافة الرسمية (ddev/ddev-adminer، ddev/ddev-phpmyadmin)، تُضاف إلى المشروع أول مرة تُطلب فيها، ويُعاد تشغيل المشروع. لا تستطيع بيئات التشغيل الأخرى إضافة إدارة عبر الويب إلى المشروع بعد.",
+  "Adminer and phpMyAdmin": "Adminer وphpMyAdmin",
+  "phpMyAdmin": "phpMyAdmin",
+  "None": "لا شيء",
+  "Exports kept per project": "عدد عمليات التصدير المحفوظة لكل مشروع",
+  "How many exports of one project the backups folder keeps. When a new one is made the oldest go, the exports made before an import among them; never the dump an import is reading. 0 keeps every one.": "كم عملية تصدير لمشروع واحد يحتفظ بها مجلد النسخ الاحتياطية. عند إنشاء تصدير جديد تُحذف الأقدم، ومنها عمليات التصدير التي أُجريت قبل استيراد؛ ولا يُحذف أبدًا التفريغ الذي يقرؤه استيراد جارٍ. القيمة 0 تحتفظ بها كلها."
+}
