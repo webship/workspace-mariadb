@@ -1,5 +1,9 @@
 # @webship.co/workspace-mariadb
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-mariadb) · [GitHub](https://github.com/webship/workspace-mariadb) · [Issues](https://github.com/webship/workspace-mariadb/issues) · [Releases](https://github.com/webship/workspace-mariadb/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/mariadb) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 MariaDB for the [Webship Workspace](https://github.com/webship/workspace), the container-based development workspace
 (DDEV by default): the **DATABASE** menu on every project row whose database is MariaDB, and its tool,
 `cmd-tools-mariadb.sh`, on DDEV, on Docker Compose, Podman, Kubernetes, Lando and Docksal, and on a compose file of
@@ -9,14 +13,16 @@ which draws the menu.
 MariaDB is the database DDEV gives a project when its config names none, and the one the Workspace's runtime layer
 gives a project it builds on another runtime: most sites of a workspace have one.
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
-bash core/scripts/plugins.sh --require github:webship/workspace-mariadb
+bash core/scripts/plugins.sh --require @webship.co/workspace-mariadb
 bash core/scripts/plugins.sh --activate mariadb --with-needs
 bash core/scripts/plugins.sh --install mariadb
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require mariadb --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The install places `cmd-tools-mariadb.sh` into every sites folder (dev, test, demos, sandboxes, projects, …), its
 bash functions and arguments under `core/scripts/plugins/mariadb/`, its settings file, its AI items and its webship-js
